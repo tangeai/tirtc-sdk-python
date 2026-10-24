@@ -1,0 +1,19 @@
+{
+  "pep440_version": "2.6.0a17",
+  "repository": "tangeai/tirtc-sdk-python",
+  "schema": "tirtc.python-github-distribution/v1",
+  "tag": "v2.6.0-alpha.17",
+  "version": "2.6.0-alpha.17",
+  "wheels": {
+    "darwin-arm64": {
+      "filename": "tirtc-2.6.0a17-cp311-abi3-macosx_11_0_arm64.whl",
+      "sha256": "852a69591534f451a9a08d33411225f869d691c69df4054909905971346fd2c0",
+      "url": "https://github.com/tangeai/tirtc-sdk-python/releases/download/v2.6.0-alpha.17/tirtc-2.6.0a17-cp311-abi3-macosx_11_0_arm64.whl"
+    },
+    "linux-amd64": {
+      "filename": "tirtc-2.6.0a17-cp311-abi3-manylinux_2_35_x86_64.whl",
+      "sha256": "99e46fa6bd164b1d94ca6364391d52cc972704901e76862b0262806258a0b4c3",
+      "url": "https://github.com/tangeai/tirtc-sdk-python/releases/download/v2.6.0-alpha.17/tirtc-2.6.0a17-cp311-abi3-manylinux_2_35_x86_64.whl"
+    }
+  }
+}
